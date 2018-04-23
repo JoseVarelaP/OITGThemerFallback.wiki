@@ -13,7 +13,11 @@ FallbackTheme=OITGThemerFallback
 If you really need to modify this file a lot for your own theme, then please package it on your theme but with a different Fallback name, to avoid confusion and breaking if you're planning to re-obtaining the regular OITGThemerFallback.
 
 ## List of themes running OpenITGThemerFallback
-[Dance Dance Revolution NewNovaE](https://github.com/JoseVarelaP/-NotITG--DDR-NewNovaE)
+[Dance Dance Revolution NewNovaE](https://github.com/JoseVarelaP/-NotITG--DDR-NewNovaE) - 
+a work of porting and completing an old 2006 theme that was abandonded by is06, a guy who wanted to make a SuperNova-Like theme for Stepmania 3.9.
 
-[A.o.i](https://github.com/JoseVarelaP/-NotITG--Aoi)
-[DDRMax USA](https://github.com/JoseVarelaP/-NotITG--DDRMax-USA-)
+
+[A.o.i](https://github.com/JoseVarelaP/-NotITG--Aoi) - SM with A.O.I. - A.o.i for NotITG
+
+[DDRMax USA](https://github.com/JoseVarelaP/-NotITG--DDRMax-USA-) -
+A theme of DDRMAX (American Release) for NotITG.
